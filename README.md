@@ -1,4 +1,4 @@
-# SProduct Management System
+# Product Management System
 
 A role-based product and category management app built with **Next.js (App Router)**, **Supabase** (Auth + Postgres + Storage + Row Level Security) and **Zustand** for state management.
 
