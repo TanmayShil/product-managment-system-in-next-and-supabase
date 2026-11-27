@@ -866,3 +866,13 @@ if (!data?.length) throw new Error("Not allowed or record not found");
 ---
 
 *Section 9–11 SQL was reconstructed from the application code; review it against your live database before running it on production data.*
+
+
+
+---
+## 🙋‍♂️ Author
+
+Made with ❤️ by Tanmay Shil
+GitHub: [@TanmayShil](https://github.com/TanmayShil)
+
+
